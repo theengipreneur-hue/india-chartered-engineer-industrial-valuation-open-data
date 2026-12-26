@@ -1,0 +1,50 @@
+[
+  {
+    "asset_class": "CNC Machining Centres & Precision Tools",
+    "schedule_ii_years": 15,
+    "typical_residual_value_pct": 5,
+    "valuation_basis": "DRC / Market Comparable"
+  },
+  {
+    "asset_class": "Continuous Process Plant (Chemical / Pharma / Cement)",
+    "schedule_ii_years": 25,
+    "typical_residual_value_pct": 5,
+    "valuation_basis": "Depreciated Replacement Cost (DRC)"
+  },
+  {
+    "asset_class": "Solar PV Power Plant (Utility & Rooftop)",
+    "schedule_ii_years": 25,
+    "typical_residual_value_pct": 5,
+    "valuation_basis": "DCF / Income + DRC"
+  },
+  {
+    "asset_class": "Wind Turbine Generator (WTG)",
+    "schedule_ii_years": 22,
+    "typical_residual_value_pct": 5,
+    "valuation_basis": "DCF / Income + DRC"
+  },
+  {
+    "asset_class": "Heavy Earth-Moving Machinery (HEMM — Excavators, Dumpers, Cranes)",
+    "schedule_ii_years": 9,
+    "typical_residual_value_pct": 5,
+    "valuation_basis": "Market Comparable + Operating Hours Adjustment"
+  },
+  {
+    "asset_class": "Commercial Fleet (Buses, Lorries & Heavy Trucks)",
+    "schedule_ii_years": 8,
+    "typical_residual_value_pct": 5,
+    "valuation_basis": "Market Comparable + Mileage & Fitness Check"
+  },
+  {
+    "asset_class": "Factory Building (RCC / PEB Industrial Shed)",
+    "schedule_ii_years": 30,
+    "typical_residual_value_pct": 5,
+    "valuation_basis": "Land Market Value + Building DRC"
+  },
+  {
+    "asset_class": "General Plant & Machinery (Single Shift)",
+    "schedule_ii_years": 15,
+    "typical_residual_value_pct": 5,
+    "valuation_basis": "DRC (with 1.5x Double-Shift / 2.0x Triple-Shift Depreciation)"
+  }
+]

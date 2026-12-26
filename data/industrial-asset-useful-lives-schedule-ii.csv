@@ -1,0 +1,9 @@
+asset_class,schedule_ii_years,typical_residual_value_pct,valuation_basis
+CNC Machining Centres & Precision Tools,15,5,DRC / Market Comparable
+Continuous Process Plant (Chemical / Pharma / Cement),25,5,Depreciated Replacement Cost (DRC)
+Solar PV Power Plant (Utility & Rooftop),25,5,DCF / Income + DRC
+Wind Turbine Generator (WTG),22,5,DCF / Income + DRC
+"Heavy Earth-Moving Machinery (HEMM — Excavators, Dumpers, Cranes)",9,5,Market Comparable + Operating Hours Adjustment
+"Commercial Fleet (Buses, Lorries & Heavy Trucks)",8,5,Market Comparable + Mileage & Fitness Check
+Factory Building (RCC / PEB Industrial Shed),30,5,Land Market Value + Building DRC
+General Plant & Machinery (Single Shift),15,5,DRC (with 1.5x Double-Shift / 2.0x Triple-Shift Depreciation)

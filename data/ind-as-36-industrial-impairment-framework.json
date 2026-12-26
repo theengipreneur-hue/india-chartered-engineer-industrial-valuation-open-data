@@ -1,0 +1,18 @@
+{
+  "standard": "Ind AS 36 — Impairment of Assets (Industrial Plants, Machinery & Factory Buildings)",
+  "source_url": "https://theengipreneur.in/impairment",
+  "core_rule": "Impairment Loss = Carrying Amount - Recoverable Amount, where Recoverable Amount = max(Fair Value Less Costs of Disposal [FVLCD], Value in Use [VIU])",
+  "key_industrial_triggers": [
+    "Sustained capacity utilisation below 50–60% or idle production lines",
+    "Technological obsolescence or stricter environmental / emission norms",
+    "Significant decline in market value of specialised plant & machinery",
+    "Restructuring, plant closure, or adverse raw material / power tariff shifts"
+  ],
+  "reference_guides": [
+    "https://theengipreneur.in/impairment/cash-generating-unit",
+    "https://theengipreneur.in/impairment/plant-and-machinery",
+    "https://theengipreneur.in/impairment/factory-buildings",
+    "https://theengipreneur.in/impairment/balance-sheet-effect",
+    "https://theengipreneur.in/impairment/real-cases"
+  ]
+}

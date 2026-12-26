@@ -1,0 +1,38 @@
+[
+  {
+    "certificate": "Secondhand / Used Machinery Import Certificate",
+    "authority": "Indian Customs (CBIC Circular 07/2020-Cus)",
+    "key_checks": "Year of manufacture, residual life (>5 yrs), refurbishment cost, fair CIF value, original price",
+    "url": "https://theengipreneur.in/chartered-engineer-certificate"
+  },
+  {
+    "certificate": "EPCG Installation & Commissioning Certificate",
+    "authority": "DGFT (Foreign Trade Policy)",
+    "key_checks": "Physical verification of imported capital goods installed at factory premises within 6 months",
+    "url": "https://theengipreneur.in/chartered-engineer-certificate/india"
+  },
+  {
+    "certificate": "Installed Production Capacity Certificate",
+    "authority": "Banks, Excise, Pollution Boards, Tenders & PSU",
+    "key_checks": "Machine-by-machine rated capacity, bottleneck analysis, shift assumptions & annual output",
+    "url": "https://theengipreneur.in/chartered-engineer-certificate"
+  },
+  {
+    "certificate": "Project Cost Vetting & Machinery Cost Certificate",
+    "authority": "Banks, NBFCs, State & Central Subsidy Schemes",
+    "key_checks": "Reasonableness of civil & P&M capex, vendor quote benchmarking & contingency review",
+    "url": "https://theengipreneur.in/services"
+  },
+  {
+    "certificate": "Residual Life Assessment (RLA) Certificate",
+    "authority": "Auditors (Schedule II Companies Act), Insurers & Buyers",
+    "key_checks": "Technical condition, operating hours, maintenance logs & remaining useful economic life",
+    "url": "https://theengipreneur.in/services"
+  },
+  {
+    "certificate": "Scrap & Obsolete Machinery Valuation Certificate",
+    "authority": "Corporate Boards, Auditors, Customs & Liquidators",
+    "key_checks": "Ferrous/non-ferrous recoverable weight, dismantling cost & net realisable scrap value",
+    "url": "https://theengipreneur.in/scrap-valuation"
+  }
+]
