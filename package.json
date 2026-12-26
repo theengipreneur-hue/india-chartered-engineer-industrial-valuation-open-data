@@ -1,0 +1,21 @@
+{
+  "name": "india-chartered-engineer-industrial-valuation-open-data",
+  "version": "1.0.0",
+  "description": "Open CC-BY-4.0 datasets for Indian Chartered Engineer certificates, Plant & Machinery valuation, Ind AS 36 impairment, Schedule II useful lives & TEV/LIE frameworks \u2014 published by The Engipreneur Consultants (TECons).",
+  "main": "index.js",
+  "homepage": "https://theengipreneur.in/",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "india",
+    "chartered-engineer",
+    "plant-machinery-valuation",
+    "ind-as-36",
+    "impairment",
+    "tev-study",
+    "lie-monitoring",
+    "epcg",
+    "cbic",
+    "theengipreneur",
+    "open-data"
+  ]
+}
